@@ -1,3 +1,5 @@
+## Program functioning
+
 ### Numeric part
 
 #### Functioning
@@ -52,3 +54,7 @@ After obtaining everything necessary (the previously mentioned dictionary) from 
 #### Testing
 
 Yet to be done.
+
+## Mathematical details
+
+
